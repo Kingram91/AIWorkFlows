@@ -1,0 +1,22 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+# User-specific
+*.user
+*.suo
+*.userosscache
+*.DotSettings.user
+.vs/
+.idea/
+# Secrets / env
+.env
+.env.*
+appsettings.*.local.json
+secrets.json
+# Node
+node_modules/
+npm-debug.log*
+# OS
+.DS_Store
+Thumbs.db
